@@ -1,0 +1,1 @@
+alert('ATENÇÃO - Este site é fictício. Todos os nomes, marcas, logotipos e demais informações são apenas ilustrativos e não correspondem a pessoas ou empresas reais.');
